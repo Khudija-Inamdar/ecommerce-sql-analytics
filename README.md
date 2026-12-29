@@ -51,8 +51,8 @@ erDiagram
     Orders ||--|{ Order_Items : contains
     Orders ||--|| Payments : has
     Orders {
-        int order_id PK
-        int customer_id FK
+        int order_id FK
+        int order_id FK
         date order_date
         string status
         string shipping_address
